@@ -1,0 +1,2 @@
+-keep class com.ashura.gallery.data.** { *; }
+-keepattributes *Annotation*
