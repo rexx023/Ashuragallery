@@ -7,7 +7,7 @@ import com.ashura.gallery.data.SortOrder
 import kotlinx.coroutines.flow.*
 import kotlinx.coroutines.launch
 
-class GalleryViewModel(app: AshuraGalleryApp) : ViewModel() {
+class GalleryViewModel(private val app: AshuraGalleryApp) : ViewModel() {
     private val sort = MutableStateFlow(SortOrder.NEWEST)
     val favorites: StateFlow<Set<Long>> = app.repository.favoriteIds()
         .map { it.toSet() }
